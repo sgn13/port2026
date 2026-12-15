@@ -4788,7 +4788,7 @@ header{
 }
 
 header h1{
-    font-weight: 200;
+    font-weight: 500;
     font-size: 60px;
     color: #464242;
 
@@ -4811,6 +4811,188 @@ section p {
     color: #464242;
 
 }
+
+/* =========================================
+   TERMINAL STYLE HERO
+========================================= */
+
+.terminal-hero {
+    max-width: 1000px;
+    /* margin: 65px auto 80px; */
+    color: #464242;
+}
+
+/* INTRODUCTION LAYOUT */
+
+.hero-main {
+    display: grid;
+    grid-template-columns: 1.6fr 0.8fr;
+    gap: 65px;
+    /* align-items: center; */
+}
+
+.hero-intro h1 {
+    font-size: 36px;
+    line-height: 1.45;
+    margin-bottom: 25px;
+    color: #464242;
+    font-family: inherit;
+}
+
+.terminal-highlight {
+    color: #464242;
+}
+
+.hero-intro p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #464242;
+    margin-bottom: 20px;
+}
+
+/* SOCIAL LINKS */
+
+.hero-connect {
+    text-align: center;
+}
+
+.hero-connect h3 {
+    margin-top:0;
+    font-size: 14px;
+    color: #AD684D;
+    margin-bottom: 25px;
+    font-family: inherit;
+}
+
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(3, 50px);
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    color: #464242;
+    font-size: 23px;
+    transition: 0.2s ease;
+}
+
+.social-links a:hover {
+    color: #464242;
+    transform: translateY(-3px);
+}
+
+.resume-link {
+    color: #464242;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.resume-link:hover {
+    color: #464242;
+}
+
+/* QUOTE */
+
+.hero-quote {
+    border: 2px solid #dea669;
+    padding: 18px 20px;
+    margin: 45px 0;
+    text-align: center;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #040303;
+}
+
+/* SKILLS */
+
+.skills-section h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 25px;
+    font-family: inherit;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    padding: 22px 15px;
+    background: rgba(255, 255, 255, 0.015);
+    border: 1px solid #dea669;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.skill-card:hover {
+    border-color: #230736;
+    transform: translateY(-3px);
+}
+
+.skill-card h3 {
+    margin-top:0;
+    font-size: 16px;
+    font-weight: normal;
+    color: #040303;
+    margin-bottom: 18px;
+    font-family: inherit;
+}
+
+.skill-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.skill-icons span {
+    font-size: 12px;
+    color: #040303;
+    border: 1px solid rgba(20, 20, 20, 0.24);
+    padding: 6px 10px;
+    border-radius: 3px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    .terminal-hero {
+        /* margin: 40px 15px 60px; */
+    }
+
+    .hero-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-intro h1 {
+        font-size: 29px;
+    }
+
+    .hero-connect {
+        text-align: left;
+    }
+
+    .social-links {
+        justify-content: start;
+    }
+
+    .hero-quote {
+        font-size: 15px;
+        margin: 35px 0;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
 .highlight{
     color: #AD684D;
 }
