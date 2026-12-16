@@ -4949,14 +4949,27 @@ section p {
     gap: 10px;
 }
 
-.skill-icons span {
+
+.skill-icons  span {
     font-size: 12px;
     color: #040303;
     border: 1px solid rgba(20, 20, 20, 0.24);
     padding: 6px 10px;
     border-radius: 3px;
 }
+.badge-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
 
+.badge-icons  span {
+    font-size: 12px;
+    color: #484646;
+    border: 1px solid rgba(20, 20, 20, 0.24);
+    padding: 6px 10px;
+    border-radius: 3px;
+}
 /* RESPONSIVE */
 
 @media screen and (max-width: 768px) {
@@ -5000,6 +5013,7 @@ section p {
      display: flex;
       flex-direction: column;
     gap: 3rem;
+    padding-bottom:5rem;
 
 }
 .project_wrapper{
@@ -5027,7 +5041,7 @@ color:#AD684D ;
 
 .project_description{
      /* margin-left:2rem; */
-     color: #797474;
+     color: #514f4f;
 }
 
 svg{
